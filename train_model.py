@@ -21,8 +21,15 @@ X_train, X_test, y_train, y_test = train_test_split(df["text"], df["label"], tes
 
 # Create pipeline: TF-IDF + Logistic Regression
 model = Pipeline([
-    ('tfidf', TfidfVectorizer(stop_words='english')),
-    ('clf', LogisticRegression(max_iter=1000))
+    (
+        "tfidf",
+        TfidfVectorizer(
+            stop_words="english",
+            max_features=5000,
+            ngram_range=(1, 2)
+        )
+    ),
+    ("clf", LogisticRegression(max_iter=300))
 ])
 
 # Train
