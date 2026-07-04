@@ -1,0 +1,63 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ML model files (optional)
+# Uncomment if model file is large and you DON'T want GitHub upload
+# *.joblib
+# *.pkl
+
+# Environment / secrets
+.env
+.env.local
+*.pem
+*.key
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# AWS / deployment secrets
+.aws/
+credentials
+
+# SQLite history / runtime data
+messages.db
+chat_history.db
