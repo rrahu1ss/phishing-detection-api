@@ -122,7 +122,7 @@ Python 3.11.0
 (.venv) C:\phishing_api>uvicorn chat_server:app --host 127.0.0.1 --port 8000 --reload
 
 ## Architecture Diagram
-![Architecture](screenshots/phishing_arc.png)
+![Architecture](screenshots/architecture.png)
 
 
 
